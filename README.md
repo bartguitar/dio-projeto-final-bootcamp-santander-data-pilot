@@ -1,10 +1,11 @@
 # Data Pilot — Painel e Chat de Transações
 
-Projeto final desenvolvido para o Bootcamp Santander na DIO (**Desafio: Do Dataset ao Insight**).
+Projeto final desenvolvido para o Bootcamp Santander na DIO (**Data Pilot - Análise Inteligente de Dados com Agentes de IA
+**).
 
 O **Data Pilot** é uma aplicação web em Python que une um painel interativo de transações com um agente de IA conversacional usando **Function Calling** via OpenRouter — seguindo a regra de ouro: **o Python calcula todas as métricas e a IA apenas interpreta e explica os resultados em português**.
 
-> **Aplicação no ar (Streamlit Cloud):** `[cole aqui o link após o deploy]`
+> **Aplicação no ar (Streamlit Cloud):** `[https://bartguitar-dio-projeto-final-bootcamp-santander-data-app-b8lj1p.streamlit.app/]`
 
 ---
 
@@ -106,3 +107,10 @@ streamlit run app.py
 
 ### Conversa com os Dados
 ![Conversa com os Dados](assets/chat.png)
+
+## 👤 Autor
+
+Desenvolvido por **[Adriel Bart]**  
+*Estudante da DIO*  
+- [LinkedIn](www.linkedin.com/in/adriel-bart-machado-89245010b)  
+- [GitHub](https://github.com/bartguitar/dio-projeto-final-bootcamp-santander-data-pilot.git)
