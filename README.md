@@ -101,7 +101,8 @@ streamlit run app.py
 ## 📸 Prints do projeto
 
 ### Painel de Vendas
-![Painel de Vendas](assets/painel.png)
+![Painel de Vendas — Visão geral e métricas](assets/painel_1.png)
+![Painel de Vendas — Gráficos](assets/painel_2.png)
 
 ### Conversa com os Dados
 ![Conversa com os Dados](assets/chat.png)
