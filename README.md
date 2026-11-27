@@ -34,6 +34,7 @@ Os dados vêm do arquivo `transacoes.csv`, uma base fictícia de transações fi
 ├── src/
 │   ├── analise.py      # Limpeza dos dados, métricas e gráficos Plotly
 │   └── agente.py       # Integração com OpenRouter e definição das ferramentas (Function Calling)
+├── assets/             # Capturas de tela do painel e do chat
 ├── transacoes.csv      # Base de dados fictícia
 ├── requirements.txt    # Dependências do projeto
 ├── .env.example        # Modelo das variáveis de ambiente
@@ -99,4 +100,8 @@ streamlit run app.py
 
 ## 📸 Prints do projeto
 
-> Adicione aqui as capturas de tela do **Painel de Vendas** e de uma conversa no **Converse com os Dados** após subir os arquivos de imagem no repositório.
+### Painel de Vendas
+![Painel de Vendas](assets/painel.png)
+
+### Conversa com os Dados
+![Conversa com os Dados](assets/chat.png)
